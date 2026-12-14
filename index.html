@@ -10,21 +10,26 @@
 <style>
   * { box-sizing: border-box; margin: 0; }
   body {
-    min-height: 100vh; min-height: 100svh;
-    display: grid; place-content: center; justify-items: center;
-    gap: clamp(1rem, 3vw, 2rem); padding: 1.5rem;
+    min-height: 100vh; min-height: 100svh; overflow: hidden;
+    display: grid; place-items: center;
     background: #0a0a0a; color: #fff; text-align: center;
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
   }
-  h1 {
-    font-size: clamp(2.5rem, 13vw, 11rem); line-height: .9;
-    font-weight: 900; letter-spacing: -.04em;
+  .brand, h1 { grid-area: 1 / 1; }
+  .brand {
+    font-size: 19.5vw; line-height: 1; font-weight: 900;
+    letter-spacing: -.04em; white-space: nowrap;
+    color: #262626; user-select: none;
   }
-  p { font-size: clamp(1rem, 2.2vw, 1.5rem); color: #b8b8b8; }
+  h1 {
+    position: relative; padding: 0 1.5rem;
+    font-size: clamp(1.75rem, 5vw, 4.5rem); line-height: 1.1;
+    font-weight: 700; letter-spacing: -.02em;
+  }
 </style>
 </head>
 <body>
-  <h1>ATTITUDE</h1>
-  <p>Sito in costruzione</p>
+  <p class="brand">ATTITUDE</p>
+  <h1>Sito in costruzione</h1>
 </body>
 </html>
